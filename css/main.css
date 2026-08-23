@@ -1,3 +1,5 @@
+@charset "UTF-8";
+
 .about-page-advantages {
   padding: 80px 0 85px;
   background: #f7f6f3;
@@ -2162,15 +2164,15 @@ body.menu-open {
 }
 
 .hero-calculator__checkbox:checked + .hero-calculator__check::after {
-  content: "";
+  content: "✓";
   position: absolute;
-  top: 2px;
-  left: 4px;
-  width: 3px;
-  height: 6px;
-  border: solid #ffffff;
-  border-width: 0 2px 2px 0;
-  transform: rotate(45deg);
+  inset: 0;
+  display: grid;
+  place-items: center;
+  color: #ffffff;
+  font-size: 10px;
+  font-weight: 800;
+  line-height: 1;
 }
 
 .hero-calculator__option-name {
@@ -5037,6 +5039,7 @@ legend {
 .reviews__viewport {
   width: 100%;
   overflow: hidden;
+  touch-action: pan-y;
 }
 
 .reviews__track {
