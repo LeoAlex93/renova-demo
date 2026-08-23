@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="RENOVA — ремонт квартир под ключ в Москве. Косметический, капитальный и дизайнерский ремонт с фиксированной сметой и гарантией.">
+    <meta name="robots" content="noindex, nofollow">
+    <meta name="theme-color" content="#1d1d1a">
+    <title>RENOVA — ремонт квартир под ключ в Москве</title>
+    <!-- ========================================-->
+    <!-- ШРИФТЫ-->
+    <!-- ========================================-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&amp;display=swap">
+    <!-- ========================================-->
+    <!-- СТИЛИ-->
+    <!-- ========================================-->
+    <link rel="stylesheet" href="./css/main.css">
+  </head>
+  <body>
+    <!-- ========================================-->
+    <!-- HEADER-->
+    <!-- ========================================-->
+    <header class="header" id="top">
+      <div class="container">
+        <div class="header__inner"><a class="header__logo" href="./index.html" aria-label="RENOVA — на главную"><span class="header__logo-icon">R</span><span class="header__logo-content"><strong class="header__logo-title">RENOVA</strong><span class="header__logo-subtitle">Ремонт квартир под ключ</span></span></a>
+          <nav class="header__nav" aria-label="Основная навигация"><a class="header__link" href="./services.html">Услуги</a><a class="header__link" href="./portfolio.html">Портфолио</a><a class="header__link" href="./prices.html">Цены</a><a class="header__link" href="./index.html#steps">Этапы</a><a class="header__link" href="./index.html#reviews">Отзывы</a><a class="header__link" href="./about.html">О компании</a><a class="header__link" href="./contacts.html">Контакты</a></nav>
+          <div class="header__contacts"><a class="header__phone" href="./contacts.html#contact-form" aria-label="Перейти к демонстрационной форме связи">+7 (495) 123-45-67</a><span class="header__schedule">Ежедневно с 9:00 до 21:00</span></div><a class="header__button" href="./contacts.html#contact-form">Бесплатный замер</a>
+          <button class="header__burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobile-menu"><span class="header__burger-line"></span><span class="header__burger-line"></span><span class="header__burger-line"></span></button>
+        </div>
+      </div>
+      <div class="mobile-menu" id="mobile-menu">
+        <div class="container">
+          <div class="mobile-menu__inner">
+            <nav class="mobile-menu__nav" aria-label="Мобильная навигация"><a class="mobile-menu__link" href="./services.html">Услуги</a><a class="mobile-menu__link" href="./portfolio.html">Портфолио</a><a class="mobile-menu__link" href="./prices.html">Цены</a><a class="mobile-menu__link" href="./index.html#steps">Этапы</a><a class="mobile-menu__link" href="./index.html#reviews">Отзывы</a><a class="mobile-menu__link" href="./about.html">О компании</a><a class="mobile-menu__link" href="./contacts.html">Контакты</a></nav>
+            <div class="mobile-menu__bottom"><a class="mobile-menu__phone" href="./contacts.html#contact-form" aria-label="Перейти к демонстрационной форме связи">+7 (495) 123-45-67</a><span class="mobile-menu__schedule">Ежедневно с 9:00 до 21:00</span><a class="mobile-menu__button" href="./contacts.html#contact-form">Бесплатный замер</a></div>
+          </div>
+        </div>
+      </div>
+    </header>
+    <!-- ========================================-->
+    <!-- ОСНОВНОЕ СОДЕРЖИМОЕ-->
+    <!-- ========================================-->
+    <main class="main">
+      <section class="hero">
+        <div class="hero__overlay"></div>
+        <div class="container">
+          <div class="hero__inner">
+            <!-- ========================================-->
+            <!-- ЛЕВАЯ ЧАСТЬ-->
+            <!-- ========================================-->
+            <div class="hero__content">
+              <h1 class="hero__title">Ремонт квартир<br>под ключ в Москве</h1>
+              <p class="hero__subtitle">Качество. Сроки. Гарантия 3 года.</p>
+              <p class="hero__description">Делаем современный ремонт любой сложности<br>с прозрачной сметой и фиксированной ценой<br>в договоре.</p>
+              <!-- ========================================-->
+              <!-- ПРЕИМУЩЕСТВА-->
+              <!-- ========================================-->
+              <div class="hero__features">
+                <div class="hero__feature"><span class="hero__feature-icon">₽</span><span class="hero__feature-text">Фиксированная цена<br>без скрытых платежей</span></div>
+                <div class="hero__feature"><span class="hero__feature-icon">✓</span><span class="hero__feature-text">Соблюдаем сроки<br>по договору</span></div>
+                <div class="hero__feature"><span class="hero__feature-icon">3</span><span class="hero__feature-text">Гарантия на работы<br>до 3 лет</span></div>
+              </div>
+              <!-- ========================================-->
+              <!-- КНОПКИ-->
+              <!-- ========================================-->
+              <div class="hero__actions"><a class="hero__button hero__button--primary" href="#calculator">Рассчитать стоимость</a><a class="hero__button hero__button--secondary" href="#portfolio">Смотреть проекты</a></div>
+            </div>
+            <!-- ========================================-->
+            <!-- КАЛЬКУЛЯТОР-->
+            <!-- ========================================-->
+            <div class="hero-calculator" id="calculator">
+              <h2 class="hero-calculator__title">Рассчитайте стоимость ремонта</h2>
+              <p class="hero-calculator__description">Ответьте на 4 вопроса и получите<br>предварительный расчёт</p>
+              <!-- ========================================-->
+              <!-- ПЛОЩАДЬ-->
+              <!-- ========================================-->
+              <div class="hero-calculator__section">
+                <div class="hero-calculator__heading"><span class="hero-calculator__label">Площадь квартиры</span><strong class="hero-calculator__area-value"><span id="calculator-area-value">63</span> м²</strong></div>
+                <input class="hero-calculator__range" id="calculator-area" type="range" min="20" max="150" value="63" step="1" aria-label="Площадь квартиры">
+                <div class="hero-calculator__range-labels"><span>20 м²</span><span>50 м²</span><span>100 м²</span><span>150 м²</span></div>
+              </div>
+              <!-- ========================================-->
+              <!-- ТИП РЕМОНТА-->
+              <!-- ========================================-->
+              <div class="hero-calculator__section"><span class="hero-calculator__label">Тип ремонта</span>
+                <div class="hero-calculator__types">
+                  <label class="hero-calculator__type">
+                    <input type="radio" name="repair-type" value="cosmetic"><span>Косметический</span>
+                  </label>
+                  <label class="hero-calculator__type">
+                    <input type="radio" name="repair-type" value="capital" checked><span>Капитальный</span>
+                  </label>
+                  <label class="hero-calculator__type">
+                    <input type="radio" name="repair-type" value="designer"><span>Дизайнерский</span>
+                  </label>
+                </div>
+              </div>
+              <!-- ========================================-->
+              <!-- ДОПОЛНИТЕЛЬНЫЕ РАБОТЫ-->
+              <!-- ========================================-->
+              <div class="hero-calculator__section"><span class="hero-calculator__label">Дополнительные работы</span>
+                <label class="hero-calculator__option">
+                  <input class="hero-calculator__checkbox" type="checkbox" value="5000"><span class="hero-calculator__check"></span><span class="hero-calculator__option-name">Демонтажные работы</span><span class="hero-calculator__option-price">+ от 5 000 ₽</span>
+                </label>
+                <label class="hero-calculator__option">
+                  <input class="hero-calculator__checkbox" type="checkbox" value="12000" checked><span class="hero-calculator__check"></span><span class="hero-calculator__option-name">Замена электрики</span><span class="hero-calculator__option-price">+ от 12 000 ₽</span>
+                </label>
+                <label class="hero-calculator__option">
+                  <input class="hero-calculator__checkbox" type="checkbox" value="15000" checked><span class="hero-calculator__check"></span><span class="hero-calculator__option-name">Замена сантехники</span><span class="hero-calculator__option-price">+ от 15 000 ₽</span>
+                </label>
+                <label class="hero-calculator__option">
+                  <input class="hero-calculator__checkbox" type="checkbox" value="8000"><span class="hero-calculator__check"></span><span class="hero-calculator__option-name">Выравнивание стен</span><span class="hero-calculator__option-price">+ от 8 000 ₽</span>
+                </label>
+              </div>
+              <!-- ========================================-->
+              <!-- ИТОГО-->
+              <!-- ========================================-->
+              <div class="hero-calculator__result"><span class="hero-calculator__result-label">Предварительная стоимость</span><strong class="hero-calculator__result-value" id="calculator-result">1 240 000 ₽</strong></div><a class="hero-calculator__button" href="#measure">Получить точную смету</a>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="services" id="services">
+        <div class="container">
+          <!-- ========================================-->
+          <!-- ЗАГОЛОВОК-->
+          <!-- ========================================-->
+          <div class="services__header">
+            <h2 class="services__title">Виды ремонта</h2>
+            <p class="services__description">Выберите подходящий вариант ремонта для вашей квартиры</p>
+          </div>
+          <!-- ========================================-->
+          <!-- КАРТОЧКИ-->
+          <!-- ========================================-->
+          <div class="services__grid">
+            <!-- КОСМЕТИЧЕСКИЙ-->
+            <article class="services__card">
+              <div class="services__image-wrapper"><img class="services__image" src="./img/services/cosmetic.jpg" alt="Косметический ремонт квартиры" loading="lazy"><span class="services__number">01</span></div>
+              <div class="services__content">
+                <h3 class="services__card-title">Косметический ремонт</h3>
+                <p class="services__card-text">Быстрое обновление интерьера без сложной перепланировки и капитальных работ.</p>
+                <ul class="services__list">
+                  <li class="services__item">Покраска и отделка стен</li>
+                  <li class="services__item">Замена напольных покрытий</li>
+                  <li class="services__item">Обновление потолков</li>
+                  <li class="services__item">Монтаж освещения</li>
+                </ul>
+                <div class="services__bottom">
+                  <div class="services__price"><span class="services__price-label">Стоимость</span><strong class="services__price-value">от 9 000 ₽/м²</strong></div><a class="services__button" href="#measure">Рассчитать</a>
+                </div>
+              </div>
+            </article>
+            <!-- КАПИТАЛЬНЫЙ-->
+            <article class="services__card services__card--featured">
+              <div class="services__image-wrapper"><img class="services__image" src="./img/services/capital.jpg" alt="Капитальный ремонт квартиры" loading="lazy"><span class="services__number">02</span><span class="services__badge">Популярный</span></div>
+              <div class="services__content">
+                <h3 class="services__card-title">Капитальный ремонт</h3>
+                <p class="services__card-text">Полное обновление квартиры с заменой инженерных систем и всех покрытий.</p>
+                <ul class="services__list">
+                  <li class="services__item">Демонтаж старой отделки</li>
+                  <li class="services__item">Электрика и сантехника</li>
+                  <li class="services__item">Выравнивание стен и пола</li>
+                  <li class="services__item">Чистовая отделка</li>
+                </ul>
+                <div class="services__bottom">
+                  <div class="services__price"><span class="services__price-label">Стоимость</span><strong class="services__price-value">от 19 000 ₽/м²</strong></div><a class="services__button" href="#measure">Рассчитать</a>
+                </div>
+              </div>
+            </article>
+            <!-- ДИЗАЙНЕРСКИЙ-->
+            <article class="services__card">
+              <div class="services__image-wrapper"><img class="services__image" src="./img/services/designer.jpg" alt="Дизайнерский ремонт квартиры" loading="lazy"><span class="services__number">03</span></div>
+              <div class="services__content">
+                <h3 class="services__card-title">Дизайнерский ремонт</h3>
+                <p class="services__card-text">Индивидуальный интерьер по дизайн-проекту с авторским сопровождением.</p>
+                <ul class="services__list">
+                  <li class="services__item">Разработка дизайн-проекта</li>
+                  <li class="services__item">Подбор материалов и мебели</li>
+                  <li class="services__item">Сложные декоративные решения</li>
+                  <li class="services__item">Авторский надзор</li>
+                </ul>
+                <div class="services__bottom">
+                  <div class="services__price"><span class="services__price-label">Стоимость</span><strong class="services__price-value">от 27 000 ₽/м²</strong></div><a class="services__button" href="#measure">Рассчитать</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section class="portfolio" id="portfolio">
+        <div class="container">
+          <div class="portfolio__header">
+            <h2 class="portfolio__title">Наши работы</h2>
+            <div class="portfolio__filters" aria-label="Фильтр проектов">
+              <button class="portfolio__filter portfolio__filter--active" type="button" data-filter="all">Все проекты</button>
+              <button class="portfolio__filter" type="button" data-filter="cosmetic">Косметический</button>
+              <button class="portfolio__filter" type="button" data-filter="capital">Капитальный</button>
+              <button class="portfolio__filter" type="button" data-filter="designer">Дизайнерский</button>
+            </div>
+          </div>
+          <div class="portfolio__slider">
+            <button class="portfolio__arrow portfolio__arrow--prev" type="button" aria-label="Предыдущие проекты">‹</button>
+            <div class="portfolio__viewport">
+              <div class="portfolio__track">
+                <article class="portfolio__card" data-category="capital"><img class="portfolio__image" src="./img/portfolio/project-1.webp" alt="Ремонт квартиры в ЖК Фили Сити" loading="lazy">
+                  <div class="portfolio__shade"></div>
+                  <div class="portfolio__card-content">
+                    <h3 class="portfolio__card-title">ЖК Фили Сити</h3><span class="portfolio__card-area">78 м²</span>
+                  </div>
+                </article>
+                <article class="portfolio__card" data-category="cosmetic"><img class="portfolio__image" src="./img/portfolio/project-2.jpg" alt="Ремонт квартиры в ЖК Скандинавия" loading="lazy">
+                  <div class="portfolio__shade"></div>
+                  <div class="portfolio__card-content">
+                    <h3 class="portfolio__card-title">ЖК Скандинавия</h3><span class="portfolio__card-area">56 м²</span>
+                  </div>
+                </article>
+                <article class="portfolio__card" data-category="designer"><img class="portfolio__image" src="./img/portfolio/project-3.jpg" alt="Ремонт квартиры в ЖК Лефорт" loading="lazy">
+                  <div class="portfolio__shade"></div>
+                  <div class="portfolio__card-content">
+                    <h3 class="portfolio__card-title">ЖК Лефорт</h3><span class="portfolio__card-area">92 м²</span>
+                  </div>
+                </article>
+                <article class="portfolio__card" data-category="capital"><img class="portfolio__image" src="./img/portfolio/project-4.jpg" alt="Ремонт квартиры в ЖК Сердце Столицы" loading="lazy">
+                  <div class="portfolio__shade"></div>
+                  <div class="portfolio__card-content">
+                    <h3 class="portfolio__card-title">ЖК Сердце Столицы</h3><span class="portfolio__card-area">65 м²</span>
+                  </div>
+                </article>
+                <article class="portfolio__card" data-category="designer"><img class="portfolio__image" src="./img/portfolio/project-5.jpg" alt="Ремонт квартиры в ЖК Символ" loading="lazy">
+                  <div class="portfolio__shade"></div>
+                  <div class="portfolio__card-content">
+                    <h3 class="portfolio__card-title">ЖК Символ</h3><span class="portfolio__card-area">104 м²</span>
+                  </div>
+                </article>
+                <article class="portfolio__card" data-category="cosmetic"><img class="portfolio__image" src="./img/portfolio/project-6.jpg" alt="Ремонт квартиры в ЖК ЗИЛАРТ" loading="lazy">
+                  <div class="portfolio__shade"></div>
+                  <div class="portfolio__card-content">
+                    <h3 class="portfolio__card-title">ЖК ЗИЛАРТ</h3><span class="portfolio__card-area">61 м²</span>
+                  </div>
+                </article>
+              </div>
+            </div>
+            <button class="portfolio__arrow portfolio__arrow--next" type="button" aria-label="Следующие проекты">›</button>
+          </div><a class="portfolio__all" href="./portfolio.html"><span>Смотреть все проекты</span><span class="portfolio__all-arrow">→</span></a>
+        </div>
+      </section>
+      <section class="steps" id="steps">
+        <div class="container">
+          <div class="steps__header">
+            <h2 class="steps__title">Этапы работы</h2>
+            <p class="steps__description">Прозрачный процесс от замера до сдачи объекта</p>
+          </div>
+          <div class="steps__list">
+            <article class="steps__item"><span class="steps__number">1</span>
+              <h3 class="steps__item-title">Заявка и замер</h3>
+              <p class="steps__text">Вы оставляете заявку,<br>мы бесплатно выезжаем<br>на замер</p>
+            </article>
+            <article class="steps__item"><span class="steps__number">2</span>
+              <h3 class="steps__item-title">Смета и договор</h3>
+              <p class="steps__text">Составляем смету,<br>согласовываем и подписываем<br>договор</p>
+            </article>
+            <article class="steps__item"><span class="steps__number">3</span>
+              <h3 class="steps__item-title">Выполнение работ</h3>
+              <p class="steps__text">Выполняем все работы<br>строго по плану<br>и графику</p>
+            </article>
+            <article class="steps__item"><span class="steps__number">4</span>
+              <h3 class="steps__item-title">Контроль качества</h3>
+              <p class="steps__text">Проверяем качество<br>каждого этапа<br>работ</p>
+            </article>
+            <article class="steps__item"><span class="steps__number">5</span>
+              <h3 class="steps__item-title">Сдача объекта</h3>
+              <p class="steps__text">Убираем, сдаём объект<br>и подписываем<br>акт</p>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section class="prices" id="prices">
+        <div class="container">
+          <div class="prices__header">
+            <h2 class="prices__title">Цены на ремонт</h2>
+            <p class="prices__description">Стоимость указана за квадратный метр объекта</p>
+          </div>
+          <div class="prices__inner">
+            <div class="prices__table-wrapper">
+              <table class="prices__table">
+                <thead>
+                  <tr>
+                    <th>Вид ремонта</th>
+                    <th>Косметический</th>
+                    <th>Капитальный</th>
+                    <th>Дизайнерский</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Работа и материалы</td>
+                    <td><strong>от 4 500 ₽/м²</strong></td>
+                    <td><strong>от 12 000 ₽/м²</strong></td>
+                    <td><strong>от 18 000 ₽/м²</strong></td>
+                  </tr>
+                  <tr>
+                    <td>Черновые материалы</td>
+                    <td><span class="prices__minus">—</span></td>
+                    <td><span class="prices__check">✓</span></td>
+                    <td><span class="prices__check">✓</span></td>
+                  </tr>
+                  <tr>
+                    <td>Чистовые материалы</td>
+                    <td><span class="prices__check">✓</span></td>
+                    <td><span class="prices__check">✓</span></td>
+                    <td><span class="prices__check">✓</span></td>
+                  </tr>
+                  <tr>
+                    <td>Дизайн-проект</td>
+                    <td><span class="prices__minus">—</span></td>
+                    <td><span class="prices__minus">—</span></td>
+                    <td><span class="prices__check">✓</span></td>
+                  </tr>
+                  <tr>
+                    <td>Гарантия</td>
+                    <td>1 год</td>
+                    <td>2 года</td>
+                    <td>3 года</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <aside class="prices__estimate"><span class="prices__estimate-icon"></span>
+              <h3 class="prices__estimate-title">Точная смета<br>под ваш проект</h3>
+              <p class="prices__estimate-text">Рассчитаем стоимость ремонта именно вашей квартиры с учётом всех пожеланий.</p><a class="prices__estimate-button" href="#measure">Получить смету</a>
+            </aside>
+          </div>
+        </div>
+      </section>
+      <section class="benefits" id="about">
+        <div class="container">
+          <div class="benefits__inner">
+            <article class="benefits__item"><span class="benefits__icon">20%</span>
+              <div class="benefits__content">
+                <h3 class="benefits__title">Материалы<br>со скидкой до 20%</h3>
+                <p class="benefits__text">Закупаем материалы у проверенных поставщиков</p>
+              </div>
+            </article>
+            <article class="benefits__item"><span class="benefits__icon">₽</span>
+              <div class="benefits__content">
+                <h3 class="benefits__title">Фиксированная смета</h3>
+                <p class="benefits__text">Цена в договоре не изменится до конца работ</p>
+              </div>
+            </article>
+            <article class="benefits__item"><span class="benefits__icon">5+</span>
+              <div class="benefits__content">
+                <h3 class="benefits__title">Профессиональная команда</h3>
+                <p class="benefits__text">Опытные мастера со стажем от 5 лет</p>
+              </div>
+            </article>
+            <article class="benefits__item"><span class="benefits__icon">✓</span>
+              <div class="benefits__content">
+                <h3 class="benefits__title">Чистота и порядок</h3>
+                <p class="benefits__text">Убираем после себя каждый день</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section class="reviews" id="reviews">
+        <div class="container">
+          <div class="reviews__header">
+            <h2 class="reviews__title">Отзывы наших клиентов</h2>
+          </div>
+          <div class="reviews__slider">
+            <button class="reviews__arrow reviews__arrow--prev" type="button" aria-label="Предыдущие отзывы">‹</button>
+            <div class="reviews__viewport">
+              <div class="reviews__track">
+                <article class="reviews__card">
+                  <div class="reviews__top">
+                    <div class="reviews__author"><img class="reviews__avatar" src="./img/reviews/ivan_petrov.jpg" alt="Иван Петров" loading="lazy">
+                      <div class="reviews__author-info">
+                        <h3 class="reviews__name">Иван Петров</h3>
+                        <p class="reviews__project">ЖК Скандинавия, 56 м²</p>
+                      </div>
+                    </div><span class="reviews__rating" aria-label="Оценка 5 из 5">★★★★★</span>
+                  </div>
+                  <p class="reviews__text">
+                    Спасибо команде RENOVA за отличный ремонт!
+                    Все сделали в срок, качественно и без лишних
+                    нервов. Результат превзошёл ожидания.
+                  </p>
+                </article>
+                <article class="reviews__card">
+                  <div class="reviews__top">
+                    <div class="reviews__author"><img class="reviews__avatar" src="./img/reviews/olga_smirnova.jpg" alt="Ольга Смирнова" loading="lazy">
+                      <div class="reviews__author-info">
+                        <h3 class="reviews__name">Ольга Смирнова</h3>
+                        <p class="reviews__project">ЖК Лефорт, 92 м²</p>
+                      </div>
+                    </div><span class="reviews__rating" aria-label="Оценка 5 из 5">★★★★★</span>
+                  </div>
+                  <p class="reviews__text">
+                    Очень понравился подход к работе. Всегда на связи,
+                    помогли с выбором материалов и решением сложных
+                    задач. Рекомендую!
+                  </p>
+                </article>
+                <article class="reviews__card">
+                  <div class="reviews__top">
+                    <div class="reviews__author"><img class="reviews__avatar" src="./img/reviews/aleksey_kuznetsov.jpg" alt="Алексей Кузнецов" loading="lazy">
+                      <div class="reviews__author-info">
+                        <h3 class="reviews__name">Алексей Кузнецов</h3>
+                        <p class="reviews__project">ЖК Фили Сити, 78 м²</p>
+                      </div>
+                    </div><span class="reviews__rating" aria-label="Оценка 5 из 5">★★★★★</span>
+                  </div>
+                  <p class="reviews__text">
+                    Чёткие сроки, прозрачная смета и высокое качество
+                    работ. Уже рекомендовал друзьям и знакомым.
+                    Спасибо!
+                  </p>
+                </article>
+                <article class="reviews__card">
+                  <div class="reviews__top">
+                    <div class="reviews__author"><img class="reviews__avatar" src="./img/reviews/maria_volkova.jpg" alt="Мария Волкова" loading="lazy">
+                      <div class="reviews__author-info">
+                        <h3 class="reviews__name">Мария Волкова</h3>
+                        <p class="reviews__project">ЖК Символ, 104 м²</p>
+                      </div>
+                    </div><span class="reviews__rating" aria-label="Оценка 5 из 5">★★★★★</span>
+                  </div>
+                  <p class="reviews__text">
+                    Ремонт прошёл спокойно и без неприятных сюрпризов.
+                    Все вопросы решались быстро, а итоговая стоимость
+                    полностью совпала со сметой.
+                  </p>
+                </article>
+                <article class="reviews__card">
+                  <div class="reviews__top">
+                    <div class="reviews__author"><img class="reviews__avatar" src="./img/reviews/dmitriy_orlov.jpg" alt="Дмитрий Орлов" loading="lazy">
+                      <div class="reviews__author-info">
+                        <h3 class="reviews__name">Дмитрий Орлов</h3>
+                        <p class="reviews__project">ЖК ЗИЛАРТ, 61 м²</p>
+                      </div>
+                    </div><span class="reviews__rating" aria-label="Оценка 5 из 5">★★★★★</span>
+                  </div>
+                  <p class="reviews__text">
+                    Отличная организация работы и постоянный контроль
+                    качества. Квартиру сдали точно в согласованный срок.
+                    Результатом очень довольны.
+                  </p>
+                </article>
+              </div>
+            </div>
+            <button class="reviews__arrow reviews__arrow--next" type="button" aria-label="Следующие отзывы">›</button>
+          </div>
+          <div class="reviews__pagination" aria-label="Навигация по отзывам"></div>
+        </div>
+      </section>
+      <section class="measure" id="measure">
+        <div class="container">
+          <div class="measure__inner">
+            <div class="measure__content">
+              <h2 class="measure__title">Получите бесплатный<br>замер и точную смету</h2>
+              <p class="measure__description">Наш специалист приедет в удобное время,<br>выполнит замеры и рассчитает стоимость ремонта.</p>
+              <ul class="measure__features">
+                <li class="measure__feature"><span class="measure__check">✓</span>
+                  <div class="measure__feature-content"><strong class="measure__feature-title">Выезд замерщика бесплатно</strong><span class="measure__feature-text">В пределах МКАД и до 30 км</span></div>
+                </li>
+                <li class="measure__feature"><span class="measure__check">✓</span>
+                  <div class="measure__feature-content"><strong class="measure__feature-title">Расчёт сметы в течение 1 дня</strong><span class="measure__feature-text">Подробная смета с материалами и работами</span></div>
+                </li>
+                <li class="measure__feature"><span class="measure__check">✓</span>
+                  <div class="measure__feature-content"><strong class="measure__feature-title">Никаких обязательств после замера</strong><span class="measure__feature-text">Вы принимаете решение только после расчёта</span></div>
+                </li>
+              </ul>
+            </div>
+            <div class="measure__visual"><img class="measure__image" src="./img/measure/measure-specialist.jpg" alt="Специалист RENOVA выполняет замер квартиры" loading="lazy"></div>
+            <form class="measure__form" action="#" method="post">
+              <h3 class="measure__form-title">Оставьте заявку</h3>
+              <p class="measure__form-description">Перезвоним в течение 15 минут<br>и согласуем удобное время</p>
+              <div class="measure__fields">
+                <label class="measure__field"><span class="measure__label">Ваше имя</span>
+                  <input class="measure__input" type="text" name="name" placeholder="Например, Александр" autocomplete="name" required>
+                </label>
+                <label class="measure__field"><span class="measure__label">Телефон</span>
+                  <input class="measure__input" type="tel" name="phone" placeholder="+7 (___) ___-__-__" autocomplete="tel" inputmode="tel" required>
+                </label>
+              </div>
+              <button class="measure__button" type="submit">Записаться на бесплатный замер</button>
+              <p class="measure__privacy">Это демонстрационная форма — данные никуда не отправляются.<br>Подробнее в <a class="measure__privacy-link" href="./privacy.html">описании обработки данных</a>.</p>
+              <p class="measure__status" role="status" aria-live="polite"></p>
+            </form>
+          </div>
+        </div>
+      </section>
+      <footer class="footer" id="contacts">
+        <div class="container">
+          <div class="footer__inner"><a class="footer__logo" href="./index.html" aria-label="RENOVA — на главную"><span class="footer__logo-icon">R</span><span class="footer__logo-content"><strong class="footer__logo-title">RENOVA</strong><span class="footer__logo-subtitle">РЕМОНТ КВАРТИР ПОД КЛЮЧ</span></span></a>
+            <nav class="footer__nav" aria-label="Навигация в подвале"><a class="footer__link" href="./services.html">Услуги</a><a class="footer__link" href="./portfolio.html">Портфолио</a><a class="footer__link" href="./prices.html">Цены</a><a class="footer__link" href="./index.html#steps">Этапы</a><a class="footer__link" href="./index.html#reviews">Отзывы</a><a class="footer__link" href="./about.html">О компании</a><a class="footer__link" href="./contacts.html">Контакты</a></nav>
+            <div class="footer__right">
+              <div class="footer__contacts"><a class="footer__phone" href="./contacts.html#contact-form" aria-label="Перейти к демонстрационной форме связи">+7 (495) 123-45-67</a><span class="footer__schedule">Ежедневно с 9:00 до 21:00</span></div>
+              <div class="footer__socials"><a class="footer__social" href="./contacts.html#contact-form" aria-label="Перейти к форме связи — WhatsApp"><img class="footer__social-icon" src="./img/icons/whatsapp.svg" alt="" aria-hidden="true"></a><a class="footer__social" href="./contacts.html#contact-form" aria-label="Перейти к форме связи — Telegram"><img class="footer__social-icon" src="./img/icons/telegram.svg" alt="" aria-hidden="true"></a><a class="footer__social" href="./contacts.html#contact-form" aria-label="Перейти к форме связи — Instagram"><img class="footer__social-icon" src="./img/icons/instagram.svg" alt="" aria-hidden="true"></a></div>
+            </div>
+          </div>
+          <div class="footer__bottom"><span class="footer__copyright">© 2026 RENOVA</span><span class="footer__demo">Демонстрационный проект. Контакты, отзывы и персонажи вымышлены.</span><a class="footer__policy" href="./privacy.html">Политика конфиденциальности</a></div>
+        </div>
+      </footer>
+    </main>
+    <!-- ========================================-->
+    <!-- JAVASCRIPT-->
+    <!-- ========================================-->
+    <script src="./js/index.js"></script>
+  </body>
+</html>

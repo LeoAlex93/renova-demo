@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Портфолио RENOVA — реальные проекты ремонта квартир в Москве. Кухни, гостиные, спальни и ванные комнаты.">
+    <meta name="robots" content="noindex, nofollow">
+    <meta name="theme-color" content="#1d1d1a">
+    <title>Портфолио — RENOVA</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&amp;display=swap">
+    <link rel="stylesheet" href="./css/main.css">
+  </head>
+  <body>
+    <header class="header" id="top">
+      <div class="container">
+        <div class="header__inner"><a class="header__logo" href="./index.html" aria-label="RENOVA — на главную"><span class="header__logo-icon">R</span><span class="header__logo-content"><strong class="header__logo-title">RENOVA</strong><span class="header__logo-subtitle">Ремонт квартир под ключ</span></span></a>
+          <nav class="header__nav" aria-label="Основная навигация"><a class="header__link" href="./services.html">Услуги</a><a class="header__link" href="./portfolio.html">Портфолио</a><a class="header__link" href="./prices.html">Цены</a><a class="header__link" href="./index.html#steps">Этапы</a><a class="header__link" href="./index.html#reviews">Отзывы</a><a class="header__link" href="./about.html">О компании</a><a class="header__link" href="./contacts.html">Контакты</a></nav>
+          <div class="header__contacts"><a class="header__phone" href="./contacts.html#contact-form" aria-label="Перейти к демонстрационной форме связи">+7 (495) 123-45-67</a><span class="header__schedule">Ежедневно с 9:00 до 21:00</span></div><a class="header__button" href="./contacts.html#contact-form">Бесплатный замер</a>
+          <button class="header__burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobile-menu"><span class="header__burger-line"></span><span class="header__burger-line"></span><span class="header__burger-line"></span></button>
+        </div>
+      </div>
+      <div class="mobile-menu" id="mobile-menu">
+        <div class="container">
+          <div class="mobile-menu__inner">
+            <nav class="mobile-menu__nav" aria-label="Мобильная навигация"><a class="mobile-menu__link" href="./services.html">Услуги</a><a class="mobile-menu__link" href="./portfolio.html">Портфолио</a><a class="mobile-menu__link" href="./prices.html">Цены</a><a class="mobile-menu__link" href="./index.html#steps">Этапы</a><a class="mobile-menu__link" href="./index.html#reviews">Отзывы</a><a class="mobile-menu__link" href="./about.html">О компании</a><a class="mobile-menu__link" href="./contacts.html">Контакты</a></nav>
+            <div class="mobile-menu__bottom"><a class="mobile-menu__phone" href="./contacts.html#contact-form" aria-label="Перейти к демонстрационной форме связи">+7 (495) 123-45-67</a><span class="mobile-menu__schedule">Ежедневно с 9:00 до 21:00</span><a class="mobile-menu__button" href="./contacts.html#contact-form">Бесплатный замер</a></div>
+          </div>
+        </div>
+      </div>
+    </header>
+    <main class="main">
+      <section class="portfolio-page-hero">
+        <div class="container">
+          <div class="portfolio-page-hero__inner">
+            <div class="portfolio-page-hero__content">
+              <nav class="portfolio-page-hero__breadcrumbs" aria-label="Хлебные крошки"><a class="portfolio-page-hero__breadcrumb" href="./index.html">Главная</a><span class="portfolio-page-hero__breadcrumb-arrow">/</span><span class="portfolio-page-hero__breadcrumb portfolio-page-hero__breadcrumb--current">Портфолио</span></nav>
+              <h1 class="portfolio-page-hero__title">Портфолио</h1>
+              <p class="portfolio-page-hero__description">Реальные проекты, выполненные нашей командой.<br>Качество в деталях, результат в каждом объекте.</p>
+              <div class="portfolio-page-hero__stats">
+                <div class="portfolio-page-hero__stat"><strong class="portfolio-page-hero__stat-value">250+</strong><span class="portfolio-page-hero__stat-text">проектов<br>выполнено</span></div>
+                <div class="portfolio-page-hero__stat"><strong class="portfolio-page-hero__stat-value">8 лет</strong><span class="portfolio-page-hero__stat-text">опыта<br>работы</span></div>
+                <div class="portfolio-page-hero__stat"><strong class="portfolio-page-hero__stat-value">100%</strong><span class="portfolio-page-hero__stat-text">довольных<br>клиентов</span></div>
+                <div class="portfolio-page-hero__stat"><strong class="portfolio-page-hero__stat-value">до 3 лет</strong><span class="portfolio-page-hero__stat-text">гарантии<br>на работы</span></div>
+              </div>
+            </div>
+            <div class="portfolio-page-hero__visual"><img class="portfolio-page-hero__image" src="./img/portfolio/project-1.webp" alt="Современный интерьер квартиры RENOVA">
+              <div class="portfolio-page-hero__fade"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="portfolio-page-projects">
+        <div class="container">
+          <div class="portfolio-page-projects__filters" aria-label="Фильтр проектов">
+            <button class="portfolio-page-projects__filter portfolio-page-projects__filter--active" type="button" data-portfolio-filter="all">Все проекты</button>
+            <button class="portfolio-page-projects__filter" type="button" data-portfolio-filter="living">Гостиные</button>
+            <button class="portfolio-page-projects__filter" type="button" data-portfolio-filter="kitchen">Кухни</button>
+            <button class="portfolio-page-projects__filter" type="button" data-portfolio-filter="bedroom">Спальни</button>
+            <button class="portfolio-page-projects__filter" type="button" data-portfolio-filter="bathroom">Ванные комнаты</button>
+            <button class="portfolio-page-projects__filter" type="button" data-portfolio-filter="hall">Прихожие</button>
+          </div>
+          <div class="portfolio-page-projects__grid">
+            <!-- =================================================-->
+            <!-- PROJECT 1-->
+            <!-- =================================================-->
+            <article class="portfolio-page-projects__card" data-portfolio-category="living">
+              <div class="portfolio-page-projects__visual"><img class="portfolio-page-projects__image" src="./img/portfolio/project-1.webp" alt="Квартира 85 м² в ЖК Сердце столицы" loading="lazy"></div>
+              <div class="portfolio-page-projects__content">
+                <h2 class="portfolio-page-projects__card-title">Квартира 85 м² в ЖК «Сердце столицы»</h2>
+                <p class="portfolio-page-projects__meta">Премиум ремонт<span>•</span>3 комнаты<span>•</span>85 м²</p><a class="portfolio-page-projects__link" href="./project.html"><span>Смотреть проект</span><span class="portfolio-page-projects__arrow">→</span></a>
+              </div>
+            </article>
+            <!-- =================================================-->
+            <!-- PROJECT 2-->
+            <!-- =================================================-->
+            <article class="portfolio-page-projects__card" data-portfolio-category="kitchen">
+              <div class="portfolio-page-projects__visual"><img class="portfolio-page-projects__image" src="./img/portfolio/project-2.jpg" alt="Квартира 60 м² в ЖК Скандинавия" loading="lazy"></div>
+              <div class="portfolio-page-projects__content">
+                <h2 class="portfolio-page-projects__card-title">Квартира 60 м² в ЖК «Скандинавия»</h2>
+                <p class="portfolio-page-projects__meta">Современный ремонт<span>•</span>2 комнаты<span>•</span>60 м²</p><a class="portfolio-page-projects__link" href="./project.html"><span>Смотреть проект</span><span class="portfolio-page-projects__arrow">→</span></a>
+              </div>
+            </article>
+            <!-- =================================================-->
+            <!-- PROJECT 3-->
+            <!-- =================================================-->
+            <article class="portfolio-page-projects__card" data-portfolio-category="bathroom">
+              <div class="portfolio-page-projects__visual"><img class="portfolio-page-projects__image" src="./img/portfolio/project-3.jpg" alt="Квартира 75 м² в ЖК Настоящее" loading="lazy"></div>
+              <div class="portfolio-page-projects__content">
+                <h2 class="portfolio-page-projects__card-title">Квартира 75 м² в ЖК «Настоящее»</h2>
+                <p class="portfolio-page-projects__meta">Современный стиль<span>•</span>2 комнаты<span>•</span>75 м²</p><a class="portfolio-page-projects__link" href="./project.html"><span>Смотреть проект</span><span class="portfolio-page-projects__arrow">→</span></a>
+              </div>
+            </article>
+            <!-- =================================================-->
+            <!-- PROJECT 4-->
+            <!-- =================================================-->
+            <article class="portfolio-page-projects__card" data-portfolio-category="bedroom">
+              <div class="portfolio-page-projects__visual"><img class="portfolio-page-projects__image" src="./img/portfolio/project-4.jpg" alt="Квартира 95 м² в ЖК Ривер Парк" loading="lazy"></div>
+              <div class="portfolio-page-projects__content">
+                <h2 class="portfolio-page-projects__card-title">Квартира 95 м² в ЖК «Ривер Парк»</h2>
+                <p class="portfolio-page-projects__meta">Премиум ремонт<span>•</span>3 комнаты<span>•</span>95 м²</p><a class="portfolio-page-projects__link" href="./project.html"><span>Смотреть проект</span><span class="portfolio-page-projects__arrow">→</span></a>
+              </div>
+            </article>
+            <!-- =================================================-->
+            <!-- PROJECT 5-->
+            <!-- =================================================-->
+            <article class="portfolio-page-projects__card" data-portfolio-category="living">
+              <div class="portfolio-page-projects__visual"><img class="portfolio-page-projects__image" src="./img/portfolio/project-5.jpg" alt="Квартира 70 м² в ЖК Level Амурская" loading="lazy"></div>
+              <div class="portfolio-page-projects__content">
+                <h2 class="portfolio-page-projects__card-title">Квартира 70 м² в ЖК «Level Амурская»</h2>
+                <p class="portfolio-page-projects__meta">Современный ремонт<span>•</span>2 комнаты<span>•</span>70 м²</p><a class="portfolio-page-projects__link" href="./project.html"><span>Смотреть проект</span><span class="portfolio-page-projects__arrow">→</span></a>
+              </div>
+            </article>
+            <!-- =================================================-->
+            <!-- PROJECT 6-->
+            <!-- =================================================-->
+            <article class="portfolio-page-projects__card" data-portfolio-category="bathroom">
+              <div class="portfolio-page-projects__visual"><img class="portfolio-page-projects__image" src="./img/portfolio/project-6.jpg" alt="Квартира 65 м² в ЖК Символ" loading="lazy"></div>
+              <div class="portfolio-page-projects__content">
+                <h2 class="portfolio-page-projects__card-title">Квартира 65 м² в ЖК «Символ»</h2>
+                <p class="portfolio-page-projects__meta">Современный стиль<span>•</span>2 комнаты<span>•</span>65 м²</p><a class="portfolio-page-projects__link" href="./project.html"><span>Смотреть проект</span><span class="portfolio-page-projects__arrow">→</span></a>
+              </div>
+            </article>
+            <!-- =================================================-->
+            <!-- PROJECT 7-->
+            <!-- =================================================-->
+            <article class="portfolio-page-projects__card" data-portfolio-category="kitchen">
+              <div class="portfolio-page-projects__visual"><img class="portfolio-page-projects__image" src="./img/services/capital.jpg" alt="Квартира 50 м² в ЖК Лефорт" loading="lazy"></div>
+              <div class="portfolio-page-projects__content">
+                <h2 class="portfolio-page-projects__card-title">Квартира 50 м² в ЖК «Лефорт»</h2>
+                <p class="portfolio-page-projects__meta">Современный ремонт<span>•</span>2 комнаты<span>•</span>50 м²</p><a class="portfolio-page-projects__link" href="./project.html"><span>Смотреть проект</span><span class="portfolio-page-projects__arrow">→</span></a>
+              </div>
+            </article>
+            <!-- =================================================-->
+            <!-- PROJECT 8-->
+            <!-- =================================================-->
+            <article class="portfolio-page-projects__card" data-portfolio-category="hall">
+              <div class="portfolio-page-projects__visual"><img class="portfolio-page-projects__image" src="./img/services/cosmetic.jpg" alt="Квартира 68 м² в ЖК Петровский парк" loading="lazy"></div>
+              <div class="portfolio-page-projects__content">
+                <h2 class="portfolio-page-projects__card-title">Квартира 68 м² в ЖК «Петровский парк»</h2>
+                <p class="portfolio-page-projects__meta">Современный стиль<span>•</span>2 комнаты<span>•</span>68 м²</p><a class="portfolio-page-projects__link" href="./project.html"><span>Смотреть проект</span><span class="portfolio-page-projects__arrow">→</span></a>
+              </div>
+            </article>
+            <!-- =================================================-->
+            <!-- PROJECT 9-->
+            <!-- =================================================-->
+            <article class="portfolio-page-projects__card" data-portfolio-category="bedroom">
+              <div class="portfolio-page-projects__visual"><img class="portfolio-page-projects__image" src="./img/services/designer.jpg" alt="Квартира 80 м² в ЖК West Garden" loading="lazy"></div>
+              <div class="portfolio-page-projects__content">
+                <h2 class="portfolio-page-projects__card-title">Квартира 80 м² в ЖК «West Garden»</h2>
+                <p class="portfolio-page-projects__meta">Премиум ремонт<span>•</span>3 комнаты<span>•</span>80 м²</p><a class="portfolio-page-projects__link" href="./project.html"><span>Смотреть проект</span><span class="portfolio-page-projects__arrow">→</span></a>
+              </div>
+            </article>
+          </div>
+          <button class="portfolio-page-projects__more" type="button">Показать ещё проекты</button>
+        </div>
+      </section>
+      <section class="portfolio-page-cta">
+        <div class="container">
+          <div class="portfolio-page-cta__inner">
+            <div class="portfolio-page-cta__main">
+              <div class="portfolio-page-cta__icon"><img class="portfolio-page-cta__icon-image" src="./img/icons/clipboard-check.svg" alt="" aria-hidden="true"></div>
+              <div class="portfolio-page-cta__content">
+                <h2 class="portfolio-page-cta__title">Хотите такой же результат?</h2>
+                <p class="portfolio-page-cta__description">Оставьте заявку — бесплатно проконсультируем<br>и рассчитаем стоимость ремонта вашей квартиры.</p>
+              </div>
+            </div>
+            <div class="portfolio-page-cta__action"><a class="portfolio-page-cta__button" href="./contacts.html#contact-form">Получить консультацию</a><span class="portfolio-page-cta__note">Ответим в течение 15 минут</span></div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="footer" id="contacts">
+      <div class="container">
+        <div class="footer__inner"><a class="footer__logo" href="./index.html" aria-label="RENOVA — на главную"><span class="footer__logo-icon">R</span><span class="footer__logo-content"><strong class="footer__logo-title">RENOVA</strong><span class="footer__logo-subtitle">РЕМОНТ КВАРТИР ПОД КЛЮЧ</span></span></a>
+          <nav class="footer__nav" aria-label="Навигация в подвале"><a class="footer__link" href="./services.html">Услуги</a><a class="footer__link" href="./portfolio.html">Портфолио</a><a class="footer__link" href="./prices.html">Цены</a><a class="footer__link" href="./index.html#steps">Этапы</a><a class="footer__link" href="./index.html#reviews">Отзывы</a><a class="footer__link" href="./about.html">О компании</a><a class="footer__link" href="./contacts.html">Контакты</a></nav>
+          <div class="footer__right">
+            <div class="footer__contacts"><a class="footer__phone" href="./contacts.html#contact-form" aria-label="Перейти к демонстрационной форме связи">+7 (495) 123-45-67</a><span class="footer__schedule">Ежедневно с 9:00 до 21:00</span></div>
+            <div class="footer__socials"><a class="footer__social" href="./contacts.html#contact-form" aria-label="Перейти к форме связи — WhatsApp"><img class="footer__social-icon" src="./img/icons/whatsapp.svg" alt="" aria-hidden="true"></a><a class="footer__social" href="./contacts.html#contact-form" aria-label="Перейти к форме связи — Telegram"><img class="footer__social-icon" src="./img/icons/telegram.svg" alt="" aria-hidden="true"></a><a class="footer__social" href="./contacts.html#contact-form" aria-label="Перейти к форме связи — Instagram"><img class="footer__social-icon" src="./img/icons/instagram.svg" alt="" aria-hidden="true"></a></div>
+          </div>
+        </div>
+        <div class="footer__bottom"><span class="footer__copyright">© 2026 RENOVA</span><span class="footer__demo">Демонстрационный проект. Контакты, отзывы и персонажи вымышлены.</span><a class="footer__policy" href="./privacy.html">Политика конфиденциальности</a></div>
+      </div>
+    </footer>
+    <script src="./js/index.js"></script>
+  </body>
+</html>
