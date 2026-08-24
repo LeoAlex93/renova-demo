@@ -6071,6 +6071,11 @@ a {
     max-width: 850px;
   }
 
+  .reviews__arrow,
+  .reviews__pagination {
+    display: none;
+  }
+
   .reviews__card {
     flex: 0 0 calc((100% - 18px) / 2);
     min-height: 220px;
