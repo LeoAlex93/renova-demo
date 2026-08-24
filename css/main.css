@@ -1753,8 +1753,8 @@
 .header__burger {
   display: none;
   position: relative;
-  width: 42px;
-  height: 42px;
+  width: 44px;
+  height: 44px;
   padding: 0;
   background: transparent;
   border: 1px solid rgba(255, 255, 255, 0.2);
@@ -1764,7 +1764,7 @@
 
 .header__burger-line {
   position: absolute;
-  left: 10px;
+  left: 11px;
   width: 20px;
   height: 1px;
   background: #ffffff;
@@ -1772,19 +1772,19 @@
 }
 
 .header__burger-line:nth-child(1) {
-  top: 13px;
+  top: 14px;
 }
 
 .header__burger-line:nth-child(2) {
-  top: 20px;
+  top: 21px;
 }
 
 .header__burger-line:nth-child(3) {
-  top: 27px;
+  top: 28px;
 }
 
 .header__burger--active .header__burger-line:nth-child(1) {
-  top: 20px;
+  top: 21px;
   transform: rotate(45deg);
 }
 
@@ -1793,7 +1793,7 @@
 }
 
 .header__burger--active .header__burger-line:nth-child(3) {
-  top: 20px;
+  top: 21px;
   transform: rotate(-45deg);
 }
 
@@ -2751,7 +2751,7 @@ body.menu-open {
 
 .portfolio-page-projects__filter {
   flex-shrink: 0;
-  min-height: 40px;
+  min-height: 44px;
   padding: 0 20px;
   color: #3e3c37;
   font-size: 12px;
@@ -7146,6 +7146,10 @@ a {
     display: none;
   }
 
+  .measure__input {
+    font-size: 16px;
+  }
+
   .measure__feature {
     grid-template-columns: 43px minmax(0, 1fr);
   }
@@ -7838,6 +7842,11 @@ a {
 
   .contacts-page-contact__field--message {
     margin-top: 17px;
+  }
+
+  .contacts-page-contact__input,
+  .contacts-page-contact__textarea {
+    font-size: 16px;
   }
 
   .contacts-page-contact__button {
@@ -8773,7 +8782,7 @@ a {
   }
 
   .portfolio-page-projects__filter {
-    min-height: 39px;
+    min-height: 44px;
     padding: 0 17px;
   }
 
@@ -9008,7 +9017,7 @@ a {
   }
 
   .measure__input {
-    font-size: 13px;
+    font-size: 16px;
   }
 
   .measure__button {
