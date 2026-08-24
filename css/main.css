@@ -6413,7 +6413,8 @@ a {
   }
 
   .about-page-team__photo-wrap {
-    height: 390px;
+    height: auto;
+    aspect-ratio: 4/5;
   }
 
   .about-page-team__name {
@@ -7784,7 +7785,8 @@ a {
   }
 
   .about-page-team__photo-wrap {
-    height: 410px;
+    height: auto;
+    aspect-ratio: 4/5;
     margin-bottom: 17px;
   }
 
