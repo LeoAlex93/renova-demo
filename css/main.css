@@ -3460,6 +3460,7 @@ body.menu-open {
   min-height: 330px;
   padding: 30px 30px 26px;
   background: #ffffff;
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-radius 0.3s ease;
 }
 
 .prices-page-plans__card + .prices-page-plans__card {
@@ -9255,6 +9256,19 @@ a {
   .container {
     padding-right: 14px;
     padding-left: 14px;
+  }
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .prices-page-plans__grid {
+    overflow: visible;
+  }
+
+  .prices-page-plans__card:hover {
+    z-index: 2;
+    border-radius: 7px;
+    box-shadow: 0 18px 38px rgba(31, 30, 27, 0.14);
+    transform: translateY(-6px);
   }
 }
 /*# sourceMappingURL=main.css.map */
