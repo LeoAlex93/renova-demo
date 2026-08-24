@@ -6894,7 +6894,7 @@ a {
 
 @media (max-width: 767px) {
   .privacy-page {
-    padding: 104px 0 54px;
+    padding: 88px 0 54px;
   }
 
   .privacy-page__breadcrumbs {
@@ -6997,8 +6997,8 @@ a {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     align-items: start;
     justify-content: initial;
-    width: 100%;
-    margin: 0;
+    width: calc(100% - 53px);
+    margin: 0 0 0 53px;
     padding: 0 0 26px;
     gap: 14px 30px;
     border-bottom: 1px solid rgba(255, 255, 255, 0.1);
@@ -7024,23 +7024,23 @@ a {
   .footer__right {
     display: flex;
     flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    width: 100%;
-    margin-top: 25px;
+    align-items: flex-start;
+    justify-content: flex-start;
+    width: calc(100% - 53px);
+    margin: 25px 0 0 53px;
     padding: 0;
     gap: 18px;
-    text-align: center;
+    text-align: left;
     border-top: 0;
   }
 
   .footer__contacts {
     display: flex;
     flex-direction: column;
-    align-items: center;
+    align-items: flex-start;
     width: 100%;
     gap: 5px;
-    text-align: center;
+    text-align: left;
   }
 
   .footer__phone {
@@ -7050,13 +7050,13 @@ a {
 
   .footer__schedule {
     font-size: 12px;
-    text-align: center;
+    text-align: left;
   }
 
   .footer__socials {
     display: flex;
     align-items: center;
-    justify-content: center;
+    justify-content: flex-start;
     width: 100%;
     gap: 16px;
   }
@@ -7075,19 +7075,20 @@ a {
   .footer__bottom {
     display: flex;
     flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    width: 100%;
+    align-items: flex-start;
+    justify-content: flex-start;
+    width: calc(100% - 53px);
+    margin-left: 53px;
     padding-top: 18px;
     gap: 7px;
-    text-align: center;
+    text-align: left;
   }
 
   .footer__copyright,
   .footer__demo,
   .footer__policy {
     font-size: 10px;
-    text-align: center;
+    text-align: left;
   }
 
   .footer__demo {
@@ -7095,7 +7096,7 @@ a {
   }
 
   .footer__policy {
-    text-align: center;
+    text-align: left;
   }
 
   .header__inner {
@@ -7217,7 +7218,7 @@ a {
   }
 
   .portfolio-page-hero {
-    padding-top: 82px;
+    padding-top: 78px;
   }
 
   .portfolio-page-hero__inner {
@@ -7226,7 +7227,7 @@ a {
   }
 
   .portfolio-page-hero__content {
-    padding: 34px 0 32px;
+    padding: 16px 0 32px;
   }
 
   .portfolio-page-hero__title {
@@ -7601,7 +7602,7 @@ a {
 
   .about-page-hero {
     min-height: 0;
-    padding: 88px 0 0;
+    padding: 78px 0 0;
   }
 
   .about-page-hero__media {
@@ -7617,7 +7618,7 @@ a {
   }
 
   .about-page-hero .container {
-    margin-top: -60px;
+    margin-top: -78px;
   }
 
   .about-page-hero__inner {
@@ -7881,7 +7882,7 @@ a {
 
   .contacts-page-hero {
     min-height: 0;
-    padding: 82px 0 0;
+    padding: 78px 0 0;
   }
 
   .contacts-page-hero__media {
@@ -7897,7 +7898,7 @@ a {
   }
 
   .contacts-page-hero .container {
-    margin-top: -60px;
+    margin-top: -78px;
   }
 
   .contacts-page-hero__inner {
@@ -8181,7 +8182,7 @@ a {
 
   .prices-page-hero {
     min-height: 500px;
-    padding: 95px 0 60px;
+    padding: 84px 0 60px;
     background-position: 62% center;
   }
 
@@ -8811,7 +8812,7 @@ a {
   }
 
   .project-page-hero {
-    padding: 90px 0 55px;
+    padding: 82px 0 55px;
   }
 
   .project-page-hero__breadcrumbs {
@@ -8874,7 +8875,7 @@ a {
 
   .services-page-hero {
     min-height: 410px;
-    padding: 95px 0 45px;
+    padding: 84px 0 45px;
     background-position: 60% center;
   }
 
@@ -8951,12 +8952,12 @@ a {
   }
 
   .footer__bottom {
-    align-items: center;
-    text-align: center;
+    align-items: flex-start;
+    text-align: left;
   }
 
   .footer__policy {
-    text-align: center;
+    text-align: left;
   }
 
   .header__logo-icon {
