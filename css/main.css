@@ -7602,7 +7602,7 @@ a {
 
   .about-page-hero {
     min-height: 0;
-    padding: 78px 0 0;
+    padding: 108px 0 0;
   }
 
   .about-page-hero__media {
@@ -7626,12 +7626,17 @@ a {
   }
 
   .about-page-hero__content {
+    position: relative;
     max-width: none;
-    padding-bottom: 45px;
+    padding: 37px 0 45px;
   }
 
   .about-page-hero__breadcrumbs {
-    margin-bottom: 22px;
+    position: absolute;
+    top: -235px;
+    left: 0;
+    z-index: 4;
+    margin-bottom: 0;
   }
 
   .about-page-hero__label {
@@ -7882,7 +7887,7 @@ a {
 
   .contacts-page-hero {
     min-height: 0;
-    padding: 78px 0 0;
+    padding: 108px 0 0;
   }
 
   .contacts-page-hero__media {
@@ -7906,12 +7911,17 @@ a {
   }
 
   .contacts-page-hero__content {
+    position: relative;
     max-width: none;
-    padding-bottom: 45px;
+    padding: 37px 0 45px;
   }
 
   .contacts-page-hero__breadcrumbs {
-    margin-bottom: 20px;
+    position: absolute;
+    top: -210px;
+    left: 0;
+    z-index: 4;
+    margin-bottom: 0;
   }
 
   .contacts-page-hero__label {
