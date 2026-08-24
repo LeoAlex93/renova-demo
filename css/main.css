@@ -3435,8 +3435,8 @@ body.menu-open {
 .prices-page-plans {
   position: relative;
   z-index: 3;
-  margin-top: -42px;
-  padding-bottom: 75px;
+  margin-top: 0;
+  padding: 32px 0 75px;
   background: #ffffff;
 }
 
@@ -8216,8 +8216,8 @@ a {
   }
 
   .prices-page-plans {
-    margin-top: -25px;
-    padding-bottom: 60px;
+    margin-top: 0;
+    padding: 24px 0 60px;
   }
 
   .prices-page-plans__grid {
